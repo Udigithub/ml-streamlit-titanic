@@ -1,0 +1,11 @@
+{
+    "model_name": "my_model",
+    "version": "1.0",
+    "input_features": [
+        "feature1",
+        "feature2",
+        "feature3"
+    ],
+    "target": "output",
+    "description": "This is a machine learning model for demonstration purposes."
+}
